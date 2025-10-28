@@ -8,12 +8,26 @@ This is the mocking exam for your final exam on 31<sup>st</sup> October. They ma
 - PP-03 to PP-09 focusing on Python
 - All the relevant labs should be reviewed
 
+![ExamImg](/img/ExamPeek.png "Exam")
+
 ## Tips
 
 - Write it by yourself, try not to use AI generative :)
 - There are solution file too!
 - I don't recommend you to put all the mock solution in the exam since **I also don't know how does the exam look like**. This one will just help you practice.
 - Happy Programming krub
+
+**fr it's not good to put these in the note**
+```
+Vacoom — 2:58 AM
+i just like making another lab exercise or pp assignment
+yay
+
+pnx — 2:58 AM
+good
+cuz if they use this
+they will ด่า u 4 sure
+```
 
 ## Task 1 - Hi~
 
